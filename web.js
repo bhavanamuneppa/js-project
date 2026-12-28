@@ -81,4 +81,3 @@ function sum(arr) {
 }
 
 console.log(sum([10, 20, 30])); // 60
-//add bhavana
